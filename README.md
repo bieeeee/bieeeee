@@ -1,4 +1,4 @@
-# 🙇🏻‍♀️ 안녕하세요, I'm Hanbyeol.
+# Hi, I'm Hanbyeol.
 
 Software engineer with a growing collection of engineering problems to solve, ranging from application architecture and system integration to applied AI.
 
